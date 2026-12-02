@@ -5,6 +5,7 @@ package ships the same text as `LICENSE.txt` at its root.
 
 | Package | Licence |
 | --- | --- |
+| `kodea/module-bac-payment` | [Kodea Proprietary Software Licence](kodea-module-bac-payment/LICENSE.txt) |
 | `kodea/module-core` | [Kodea Proprietary Software Licence](kodea-module-core/LICENSE.txt) |
 | `kodea/module-store-pickup` | [Kodea Proprietary Software Licence](kodea-module-store-pickup/LICENSE.txt) |
 
