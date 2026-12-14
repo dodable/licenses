@@ -1,0 +1,3 @@
+Copyright (c) 2026 Kodea. All rights reserved.
+
+This private development package is proprietary. No redistribution rights are granted.
