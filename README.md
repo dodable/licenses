@@ -20,12 +20,14 @@ Private development notices grant no redistribution rights.
 | `kodea/module-geo-suite` | [Kodea Proprietary Software Licence](kodea-module-geo-suite/LICENSE.txt) |
 | `kodea/module-geo-suite-framework` | [Kodea Proprietary Software Licence](kodea-module-geo-suite-framework/LICENSE.txt) |
 | `kodea/module-instaleap` | [Kodea Proprietary Software Licence](kodea-module-instaleap/LICENSE.txt) |
+| `kodea/module-page-builder` | [Open Software License 3.0](kodea-module-page-builder/LICENSE.txt) |
 | `kodea/module-page-builder-mcp` | [Kodea Proprietary Software Licence](kodea-module-page-builder-mcp/LICENSE.txt) |
 | `kodea/module-page-builder-target` | [Kodea Proprietary Software Licence](kodea-module-page-builder-target/LICENSE.txt) |
 | `kodea/module-pixelpay` | [Kodea Proprietary Software Licence](kodea-module-pixelpay/LICENSE.txt) |
 | `kodea/module-place-to-pay-payment` | [Kodea Proprietary Software Licence](kodea-module-place-to-pay-payment/LICENSE.txt) |
 | `kodea/module-powertranz-payment` | [Kodea Proprietary Software Licence](kodea-module-powertranz-payment/LICENSE.txt) |
 | `kodea/module-sepomex-integration` | [Kodea Proprietary Software Licence](kodea-module-sepomex-integration/LICENSE.txt) |
+| `kodea/module-serfinsa-payment` | [Proprietary licence](kodea-module-serfinsa-payment/LICENSE.txt) |
 | `kodea/module-store-pickup` | [Kodea Proprietary Software Licence](kodea-module-store-pickup/LICENSE.txt) |
 
 This repository contains licence texts only.
