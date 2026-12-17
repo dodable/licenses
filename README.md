@@ -8,6 +8,7 @@ Each linked file matches the LICENSE.txt distributed with its package.
 | `kodea/module-azul-payment` | [Kodea Proprietary Software Licence](kodea-module-azul-payment/LICENSE.txt) |
 | `kodea/module-bac-payment` | [Kodea Proprietary Software Licence](kodea-module-bac-payment/LICENSE.txt) |
 | `kodea/module-bank-transfer-proof` | [Kodea Proprietary Software Licence](kodea-module-bank-transfer-proof/LICENSE.txt) |
+| `kodea/module-cardnet-payment` | [Kodea Proprietary Software Licence](kodea-module-cardnet-payment/LICENSE.txt) |
 | `kodea/module-clearsale` | [Kodea Proprietary Software Licence](kodea-module-clearsale/LICENSE.txt) |
 | `kodea/module-color-variants` | [Kodea Proprietary Software Licence](kodea-module-color-variants/LICENSE.txt) |
 | `kodea/module-core` | [Kodea Proprietary Software Licence](kodea-module-core/LICENSE.txt) |
