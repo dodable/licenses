@@ -20,6 +20,7 @@ Each linked file matches the LICENSE.txt distributed with its package.
 | `kodea/module-geo-suite` | [Kodea Proprietary Software Licence](kodea-module-geo-suite/LICENSE.txt) |
 | `kodea/module-geo-suite-framework` | [Kodea Proprietary Software Licence](kodea-module-geo-suite-framework/LICENSE.txt) |
 | `kodea/module-instaleap` | [Kodea Proprietary Software Licence](kodea-module-instaleap/LICENSE.txt) |
+| `kodea/module-neonet-payment` | [Kodea Proprietary Software Licence](kodea-module-neonet-payment/LICENSE.txt) |
 | `kodea/module-page-builder` | [Open Software License 3.0](kodea-module-page-builder/LICENSE.txt) |
 | `kodea/module-page-builder-mcp` | [Kodea Proprietary Software Licence](kodea-module-page-builder-mcp/LICENSE.txt) |
 | `kodea/module-page-builder-target` | [Kodea Proprietary Software Licence](kodea-module-page-builder-target/LICENSE.txt) |
