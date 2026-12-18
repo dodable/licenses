@@ -6,7 +6,7 @@ IMPORTANT: THIS SOFTWARE IS LICENSED, NOT SOLD.
 
 1. DEFINITIONS
 
-"Software" means the Kodea NeoNet Payment Simulator source code, modules, scripts,
+"Software" means the Kodea NeoNet Payments source code, modules, scripts,
 configuration, documentation, and related deliverables provided by Kodea.
 
 "Licensee" means the individual or legal entity receiving the Software under a
